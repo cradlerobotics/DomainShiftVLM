@@ -58,6 +58,7 @@ class OllamaCaptioner(Captioner):
                         model=self.model_name,
                         messages=messages,
                         options={
+                            "temperature": 0,
                             "num_predict": 20
                         }
                     )
