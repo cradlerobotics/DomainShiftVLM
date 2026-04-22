@@ -8,11 +8,11 @@ torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cu124
 huggingface-hub
-transformers
+transformers==4.55.2
 tqdm
 Pillow
-accelerate
-bitsandbytes
+accelerate==1.7.0
+bitsandbytes==0.45.5
 git+https://github.com/facebookresearch/sam2.git
 decord
 pandas
@@ -28,7 +28,7 @@ ipywidgets
 tiktoken
 blobfile
 protobuf
-sentencepiece
+sentencepiece==0.2.0
 timm
 num2words
 #flash-attn --no-build-isolation
